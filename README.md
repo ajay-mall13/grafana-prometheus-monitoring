@@ -15,6 +15,8 @@
 │  💻 System     ──►  📦 NodeExporter ──►  + Storage             │
 └─────────────────────────────────────────────────────────────────┘
 ```
+<img width="1278" height="711" alt="Screenshot 2026-04-30 183437" src="https://github.com/user-attachments/assets/f4a4edde-63f0-4308-abcf-a6e45adabc88" />
+
 
 | Component        | Role                                      | Port  |
 |------------------|-------------------------------------------|-------|
@@ -180,6 +182,7 @@ scrape_configs:
     static_configs:
       - targets: ['node-exporter:9100']
 ```
+<img width="1047" height="555" alt="Screenshot 2026-04-30 163651" src="https://github.com/user-attachments/assets/01bfa681-7e6e-4663-b430-a43617f3dc87" />
 
 ### Step 5 — Create Grafana Datasource Provisioning
 
@@ -196,6 +199,7 @@ datasources:
     isDefault: true
     editable: true
 ```
+<img width="449" height="458" alt="Screenshot 2026-04-30 170030" src="https://github.com/user-attachments/assets/f01be03e-a7f6-4d5d-9e1a-e4adfb260f28" />
 
 ### Step 6 — Start the Stack
 
@@ -206,6 +210,7 @@ docker compose up -d
 # Verify all containers are running
 docker compose ps
 ```
+<img width="1123" height="279" alt="Screenshot 2026-04-30 165936" src="https://github.com/user-attachments/assets/0598060d-7170-4e17-adc2-a099d88634dd" />
 
 Expected output:
 ```
@@ -254,6 +259,7 @@ http://localhost:9090/targets
 All targets should show **State: UP** ✅
 
 ---
+<img width="1558" height="741" alt="Screenshot 2026-04-30 171943" src="https://github.com/user-attachments/assets/7b0e0f49-ee72-4a25-bb2c-42333362ec89" />
 
 ## 📁 Final Project Structure
 
